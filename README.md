@@ -1,0 +1,2 @@
+# phpminiproject
+studentmanagementphp
